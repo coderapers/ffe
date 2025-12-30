@@ -1,0 +1,4 @@
+Confirm password=Подтвердите пароль
+Record '<<0>>' already exists=Запись '<<0>>' уже существует
+Sign in=Войти
+Sign up=Регистрация

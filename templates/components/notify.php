@@ -1,0 +1,1 @@
+<? render_notify($text, $type ?? null) ?>
